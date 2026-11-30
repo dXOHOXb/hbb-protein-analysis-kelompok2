@@ -21,7 +21,7 @@ Sekuens diunduh dari UniProt (Swiss-Prot): P68871, P02070, P02062, P60524, P0741
 ## Cara menjalankan
 Klik badge "Open in Colab" di atas, lalu jalankan semua cell secara berurutan.
 
-## Anggota
+## Anggota Kelompok
 - Muhammad Naufal Musyaafa
 - Pritiy Singgam
 - Ayman Human Sukma
